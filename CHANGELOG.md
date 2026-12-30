@@ -1,3 +1,7 @@
+## 0.3.0 (unreleased)
+
+- Dropped support for PHP < 8.3 and Laravel < 12
+
 ## 0.2.0 (2024-06-30)
 
 - Dropped support for PHP < 8.1 and Laravel < 10
